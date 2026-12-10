@@ -9,6 +9,7 @@ import com.gcf.primerproyectoandroid.ui.MainScreen
 import com.gcf.primerproyectoandroid.ui.MainUiState
 import com.gcf.primerproyectoandroid.ui.theme.PrimerProyectoAndroidTheme
 
+//Comentario
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
